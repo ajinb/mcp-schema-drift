@@ -1,0 +1,97 @@
+{
+ "measured": "2026-12-15",
+ "server": "@modelcontextprotocol/server-sequential-thinking@2026.7.4",
+ "rows": [
+  {
+   "zod": "4.3.6",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.4.0",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.4.1",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.4.2",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.4.3",
+   "sdk": "1.32.2",
+   "required": [
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.5.0",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.5.4",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  },
+  {
+   "zod": "4.6.7",
+   "sdk": "1.32.2",
+   "required": [
+    "nextThoughtNeeded",
+    "thought",
+    "thoughtNumber",
+    "totalThoughts"
+   ]
+  }
+ ],
+ "github_2025_4_8": [
+  {
+   "zod": "3.25.76",
+   "tools": 26,
+   "without_parameters": 0
+  },
+  {
+   "zod": "4.6.7",
+   "tools": 26,
+   "without_parameters": 26
+  }
+ ]
+}

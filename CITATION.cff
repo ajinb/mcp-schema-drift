@@ -10,8 +10,8 @@ repository-code: "https://github.com/ajinb/mcp-schema-drift"
 url: "https://cloudandsre.com"
 abstract: "Dataset, tooling and a CI guard (mcp-surface) for deployment-induced schema loss in Model Context Protocol servers: the same pinned server release can advertise emptied tool schemas depending on how its dependencies resolve."
 license: Apache-2.0
-version: "1.1.0"
-date-released: "2026-11-03"
+version: "1.2.0"
+date-released: "2026-12-15"
 keywords:
   - model-context-protocol
   - schema-drift

@@ -1,0 +1,814 @@
+[
+ {
+  "release": "server-github@0.5.1",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-github@0.6.0",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-github@0.6.1",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-github@0.6.2",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-github@2025.1.17",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-github@2025.1.23",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-github@2025.3.19",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-github@2025.3.28",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-github@2025.4.7",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-github@2025.4.8",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-gitlab@0.6.2",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-gitlab@2025.4.7",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-gitlab@2025.4.25",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-slack@0.2.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@0.3.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@0.5.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@0.6.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@0.6.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@2025.1.17",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-slack@2025.4.25",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.1.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.2.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.3.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.5.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.6.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.6.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-postgres@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@0.2.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@0.1.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@0.3.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@0.5.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.1.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.2.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@2025.4.7",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-puppeteer@2025.5.12",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.3.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.5.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.6.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.6.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-brave-search@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-google-maps@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-google-maps@0.6.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-google-maps@0.6.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-google-maps@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-filesystem@0.5.1",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@0.6.0",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@0.6.1",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@0.6.2",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.1.14",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.3.28",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.7.1",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.7.29",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.8.18",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.8.21",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": true,
+  "outcome": "emptied"
+ },
+ {
+  "release": "server-filesystem@2025.12.18",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-filesystem@2025.11.25",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-filesystem@2026.1.14",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-filesystem@2026.7.4",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-filesystem@2026.7.10",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-filesystem@2026.8.31",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.2.0",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.1.0",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.3.0",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.5.0",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.5.1",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.6.0",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.6.1",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@0.6.2",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.1.14",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.3.19",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.4.8",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.4.25",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.4.28",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.5.12",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.7.1",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.7.29",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.8.4",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.8.18",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.9.12",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.9.24",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.9.25",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.11.25",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2025.12.18",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": true,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2026.1.14",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2026.1.26",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2026.7.4",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-everything@2026.8.18",
+  "imports_zod": true,
+  "declares_zod": true,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@0.2.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@0.3.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@0.5.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@0.6.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2025.4.25",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2025.8.4",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2025.9.24",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2025.9.25",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2025.11.25",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2026.1.26",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2026.7.4",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-memory@2026.8.31",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@0.5.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@0.6.0",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@0.6.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@0.6.2",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@2025.7.1",
+  "imports_zod": false,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@2025.11.25",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@2025.12.18",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ },
+ {
+  "release": "server-sequential-thinking@2026.7.4",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "changed"
+ },
+ {
+  "release": "server-sequential-thinking@2026.8.31",
+  "imports_zod": true,
+  "declares_zod": false,
+  "calls_converter": false,
+  "outcome": "same"
+ }
+]

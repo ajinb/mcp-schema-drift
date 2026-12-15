@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mcp-schema-drift"
-version = "1.1.0"
+version = "1.2.0"
 description = "Lock and verify the tool schemas an MCP server advertises: catch total schema loss and drift before your agent does. Companion to the MCP schema-drift study."
 readme = "README.md"
 license = { text = "Apache-2.0" }

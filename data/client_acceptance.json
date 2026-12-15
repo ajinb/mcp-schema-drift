@@ -1,0 +1,190 @@
+{
+ "measured": "2026-12-15",
+ "server": "@modelcontextprotocol/server-filesystem",
+ "emptied_release": "2025.8.21",
+ "healthy_release": "2.4.3",
+ "rows": [
+  {
+   "client": "typescript",
+   "version": "1.0.1",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_literal\", \"expected\": \"object\", \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid literal value, expected \\\"object\\\"\" }, { \"code\": \"invalid_literal\", \"expected\": "
+  },
+  {
+   "client": "typescript",
+   "version": "1.0.1",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "typescript",
+   "version": "1.12.0",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_literal\", \"expected\": \"object\", \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid literal value, expected \\\"object\\\"\" }, { \"code\": \"invalid_literal\", \"expected\": "
+  },
+  {
+   "client": "typescript",
+   "version": "1.12.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "typescript",
+   "version": "1.17.4",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_literal\", \"expected\": \"object\", \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid literal value, expected \\\"object\\\"\" }, { \"code\": \"invalid_literal\", \"expected\": "
+  },
+  {
+   "client": "typescript",
+   "version": "1.17.4",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "typescript",
+   "version": "1.20.0",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_literal\", \"expected\": \"object\", \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid literal value, expected \\\"object\\\"\" }, { \"code\": \"invalid_literal\", \"expected\": "
+  },
+  {
+   "client": "typescript",
+   "version": "1.20.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "typescript",
+   "version": "1.25.0",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_value\", \"values\": [ \"object\" ], \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid input: expected \\\"object\\\"\" }, { \"code\": \"invalid_value\", \"values\": [ \"object\" ]"
+  },
+  {
+   "client": "typescript",
+   "version": "1.25.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "typescript",
+   "version": "1.29.0",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_value\", \"values\": [ \"object\" ], \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid input: expected \\\"object\\\"\" }, { \"code\": \"invalid_value\", \"values\": [ \"object\" ]"
+  },
+  {
+   "client": "typescript",
+   "version": "1.29.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "typescript",
+   "version": "1.32.2",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "[ { \"code\": \"invalid_value\", \"values\": [ \"object\" ], \"path\": [ \"tools\", 0, \"inputSchema\", \"type\" ], \"message\": \"Invalid input: expected \\\"object\\\"\" }, { \"code\": \"invalid_value\", \"values\": [ \"object\" ]"
+  },
+  {
+   "client": "typescript",
+   "version": "1.32.2",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "python",
+   "version": "1.12.4",
+   "server": "2025.8.21",
+   "accepted": true,
+   "tools": 14
+  },
+  {
+   "client": "python",
+   "version": "1.12.4",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "python",
+   "version": "1.20.0",
+   "server": "2025.8.21",
+   "accepted": true,
+   "tools": 14
+  },
+  {
+   "client": "python",
+   "version": "1.20.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "python",
+   "version": "1.26.0",
+   "server": "2025.8.21",
+   "accepted": true,
+   "tools": 14
+  },
+  {
+   "client": "python",
+   "version": "1.26.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "python",
+   "version": "1.30.0",
+   "server": "2025.8.21",
+   "accepted": true,
+   "tools": 14
+  },
+  {
+   "client": "python",
+   "version": "1.30.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "python",
+   "version": "2.0.0",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "13 validation errors for ListToolsResult tools.0.inputSchema.type Field required [type=missing, input_value={'$schema': 'http://json-...a.org/draft-07/schema#'}, input_type=dict] For further informati"
+  },
+  {
+   "client": "python",
+   "version": "2.0.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  },
+  {
+   "client": "python",
+   "version": "2.3.0",
+   "server": "2025.8.21",
+   "accepted": false,
+   "error": "13 validation errors for ListToolsResult tools.0.inputSchema.type Field required [type=missing, input_value={'$schema': 'http://json-...a.org/draft-07/schema#'}, input_type=dict] For further informati"
+  },
+  {
+   "client": "python",
+   "version": "2.3.0",
+   "server": "2.4.3",
+   "accepted": true,
+   "tools": 16
+  }
+ ]
+}
